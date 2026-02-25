@@ -1,0 +1,162 @@
+{
+  "login": {
+    "file": "login.jpg",
+    "size_kb": 105
+  },
+  "dashboard": {
+    "file": "dashboard.jpg",
+    "size_kb": 86
+  },
+  "menu": {
+    "file": "menu.jpg",
+    "size_kb": 70
+  },
+  "customise": {
+    "file": "customise.jpg",
+    "size_kb": 117
+  },
+  "tables": {
+    "file": "tables.jpg",
+    "size_kb": 78
+  },
+  "pizza_menu": {
+    "file": "pizza_menu.jpg",
+    "size_kb": 90
+  },
+  "cash_pay": {
+    "file": "cash_pay.jpg",
+    "size_kb": 91
+  },
+  "split_pay": {
+    "file": "split_pay.jpg",
+    "size_kb": 81
+  },
+  "pay_methods": {
+    "file": "pay_methods.jpg",
+    "size_kb": 106
+  },
+  "orders": {
+    "file": "orders.jpg",
+    "size_kb": 114
+  },
+  "order_created": {
+    "file": "order_created.jpg",
+    "size_kb": 112
+  },
+  "sales": {
+    "file": "sales.jpg",
+    "size_kb": 111
+  },
+  "card_reader": {
+    "file": "card_reader.jpg",
+    "size_kb": 71
+  },
+  "chinese": {
+    "file": "chinese.jpg",
+    "size_kb": 98
+  },
+  "sync": {
+    "file": "sync.jpg",
+    "size_kb": 68
+  },
+  "discount": {
+    "file": "discount.jpg",
+    "size_kb": 85
+  },
+  "dash_dark": {
+    "file": "dash_dark.jpg",
+    "size_kb": 116
+  },
+  "dash_light": {
+    "file": "dash_light.jpg",
+    "size_kb": 125
+  },
+  "signup": {
+    "file": "signup.jpg",
+    "size_kb": 41
+  },
+  "branding_setup": {
+    "file": "branding_setup.jpg",
+    "size_kb": 37
+  },
+  "web_login": {
+    "file": "web_login.jpg",
+    "size_kb": 77
+  },
+  "products_grid": {
+    "file": "products_grid.jpg",
+    "size_kb": 271
+  },
+  "product_stats": {
+    "file": "product_stats.jpg",
+    "size_kb": 193
+  },
+  "add_product": {
+    "file": "add_product.jpg",
+    "size_kb": 183
+  },
+  "prod_list": {
+    "file": "prod_list.jpg",
+    "size_kb": 109
+  },
+  "prod_grid2": {
+    "file": "prod_grid2.jpg",
+    "size_kb": 134
+  },
+  "logo_skinspace": {
+    "file": "logo_skinspace.jpg",
+    "size_kb": 4
+  },
+  "logo_sirm": {
+    "file": "logo_sirm.jpg",
+    "size_kb": 29
+  },
+  "logo_nafees": {
+    "file": "logo_nafees.jpg",
+    "size_kb": 56
+  },
+  "logo_martinco": {
+    "file": "logo_martinco.jpg",
+    "size_kb": 29
+  },
+  "logo_legends": {
+    "file": "logo_legends.jpg",
+    "size_kb": 9
+  },
+  "logo_rk": {
+    "file": "logo_rk.jpg",
+    "size_kb": 10
+  },
+  "logo_hpr": {
+    "file": "logo_hpr.jpg",
+    "size_kb": 11
+  },
+  "logo_estabulo_w": {
+    "file": "logo_estabulo_w.jpg",
+    "size_kb": 8
+  },
+  "logo_frame2": {
+    "file": "logo_frame2.jpg",
+    "size_kb": 18
+  },
+  "logo_estabulo_b": {
+    "file": "logo_estabulo_b.jpg",
+    "size_kb": 20
+  },
+  "logo_abubakr_w": {
+    "file": "logo_abubakr_w.jpg",
+    "size_kb": 10
+  },
+  "logo_abubakr_g": {
+    "file": "logo_abubakr_g.jpg",
+    "size_kb": 13
+  },
+  "order_detail": {
+    "file": "order_detail.jpg",
+    "size_kb": 106
+  },
+  "permissions": {
+    "file": "permissions.jpg",
+    "size_kb": 108
+  }
+}

@@ -1,0 +1,1455 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>FlowPOS - Join Our Leadership Team</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;600&display=swap');
+
+    :root {
+      --p: #7720B8;
+      --p2: #A855F7;
+      --pl: rgba(119, 32, 184, .12);
+      --pg: rgba(119, 32, 184, .3);
+      --pk: #E57B61;
+      --g: #34C180;
+      --bd: #13131B;
+      --w: #FFF;
+      --tm: #65656F;
+      --tl: rgba(255, 255, 255, .7);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: #13131B;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Sections */
+    .s {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .s.auto {
+      min-height: auto;
+      padding: 80px;
+    }
+
+    .si {
+      max-width: 1200px;
+      width: 100%;
+      z-index: 2;
+      position: relative;
+    }
+
+    /* Typography */
+    .lab {
+      font-family: Sora;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .h1 {
+      font-family: Sora;
+      font-size: 72px;
+      font-weight: 800;
+      line-height: 1.05;
+      color: #fff;
+      margin-bottom: 24px;
+    }
+
+    .h2 {
+      font-family: Sora;
+      font-size: 48px;
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 24px;
+    }
+
+    .h3 {
+      font-family: Sora;
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .sub {
+      font-size: 18px;
+      line-height: 1.75;
+      max-width: 700px;
+      margin-bottom: 40px;
+    }
+
+    .grad {
+      background: linear-gradient(135deg, var(--p), var(--p2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Backgrounds */
+    .bg-dark {
+      background: linear-gradient(135deg, #0E0E16, #13131B 50%, #1A1028);
+      color: #fff;
+    }
+
+    .bg-white {
+      background: #fff;
+      color: #0C0C0C;
+    }
+
+    .bg-gray {
+      background: #F8F9FB;
+      color: #0C0C0C;
+    }
+
+    /* Hero */
+    .badge {
+      display: inline-block;
+      padding: 8px 20px;
+      background: var(--pl);
+      border: 1px solid var(--pg);
+      border-radius: 50px;
+      color: var(--p2);
+      font-family: Sora;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 40px;
+    }
+
+    .roles {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .role {
+      padding: 14px 28px;
+      background: rgba(255, 255, 255, .04);
+      border: 1px solid rgba(255, 255, 255, .1);
+      border-radius: 12px;
+      color: #fff;
+      font-family: Sora;
+      font-weight: 500;
+    }
+
+    /* Product grid */
+    .pgrid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .pcard {
+      padding: 28px;
+      background: #F8F9FB;
+      border-radius: 16px;
+      border: 1px solid #EAECF0;
+    }
+
+    .pcard h3 {
+      font-family: Sora;
+      font-size: 16px;
+      font-weight: 600;
+      color: #13131B;
+      margin-bottom: 8px;
+    }
+
+    .pcard p {
+      font-size: 14px;
+      color: var(--tm);
+      line-height: 1.5;
+    }
+
+    .icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      margin-bottom: 16px;
+    }
+
+    /* Client logos */
+    .logos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+      margin-top: 50px;
+    }
+
+    .cl {
+      width: 120px;
+      height: 80px;
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, .08);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+    }
+
+    .cl img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+
+    /* Showcase */
+    .hero-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+      margin-bottom: 60px;
+    }
+
+    .bigimg {
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, .5);
+      border: 2px solid rgba(119, 32, 184, .2);
+    }
+
+    .bigimg img {
+      width: 100%;
+      display: block;
+    }
+
+    .grid4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 50px;
+    }
+
+    .grid3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 50px;
+    }
+
+    .thumb {
+      border-radius: 14px;
+      overflow: hidden;
+      position: relative;
+      border: 2px solid rgba(255, 255, 255, .05);
+    }
+
+    .thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .thumb span {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      padding: 5px 12px;
+      background: rgba(19, 19, 27, .85);
+      backdrop-filter: blur(10px);
+      border-radius: 6px;
+      font-family: Sora;
+      font-size: 11px;
+      font-weight: 600;
+      color: #fff;
+      border: 1px solid rgba(119, 32, 184, .3);
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-top: 40px;
+    }
+
+    .feat {
+      display: flex;
+      gap: 16px;
+      align-items: start;
+      padding: 20px;
+      background: rgba(255, 255, 255, .02);
+      border: 1px solid rgba(255, 255, 255, .05);
+      border-radius: 14px;
+    }
+
+    .feat img {
+      width: 220px;
+      height: 180px;
+      object-fit: cover;
+      min-width: 220px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, .08);
+    }
+
+    .feat h3 {
+      font-family: Sora;
+      font-size: 15px;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .feat p {
+      font-size: 13px;
+      color: var(--tl);
+      line-height: 1.6;
+    }
+
+    /* Numbers */
+    .nums {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+      margin-top: 50px;
+    }
+
+    .num {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(255, 255, 255, .03);
+      border: 1px solid rgba(255, 255, 255, .06);
+      border-radius: 20px;
+    }
+
+    .num b {
+      font-family: Sora;
+      font-size: 52px;
+      font-weight: 800;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .num span {
+      font-size: 15px;
+      color: var(--tl);
+    }
+
+    /* Timeline */
+    .tl {
+      position: relative;
+      margin-top: 60px;
+    }
+
+    .tl::before {
+      content: '';
+      position: absolute;
+      top: 30px;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--p), var(--pk), #13131B);
+      border-radius: 2px;
+    }
+
+    .phases {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      position: relative;
+    }
+
+    .phase {
+      text-align: center;
+      padding-top: 50px;
+    }
+
+    .dot {
+      width: 20px;
+      height: 20px;
+      background: var(--p);
+      border: 4px solid #fff;
+      border-radius: 50%;
+      position: absolute;
+      top: 21px;
+      box-shadow: 0 0 0 4px var(--pg);
+    }
+
+    .phase b {
+      font-family: Sora;
+      font-size: 18px;
+      font-weight: 700;
+      display: block;
+      margin-bottom: 8px;
+      color: #13131B;
+    }
+
+    .phase small {
+      font-family: Sora;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--p);
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .phase p {
+      font-size: 14px;
+      color: var(--tm);
+      line-height: 1.6;
+    }
+
+    .target {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 6px 16px;
+      background: var(--pl);
+      border-radius: 8px;
+      font-family: Sora;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--p);
+    }
+
+    /* Role cards */
+    .rcards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      margin-top: 50px;
+    }
+
+    .rc {
+      background: #fff;
+      border-radius: 20px;
+      padding: 40px 32px;
+      border: 1px solid #EAECF0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .rc::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+    }
+
+    .rc.c1::before {
+      background: linear-gradient(90deg, var(--p), var(--p2));
+    }
+
+    .rc.c2::before {
+      background: linear-gradient(90deg, var(--pk), #F59E0B);
+    }
+
+    .rc.c3::before {
+      background: linear-gradient(90deg, var(--g), #34D399);
+    }
+
+    .rb {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-family: Sora;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .c1 .rb {
+      background: var(--pl);
+      color: var(--p);
+    }
+
+    .c2 .rb {
+      background: rgba(229, 123, 97, .12);
+      color: var(--pk);
+    }
+
+    .c3 .rb {
+      background: rgba(52, 193, 128, .12);
+      color: var(--g);
+    }
+
+    .rc h3 {
+      font-family: Sora;
+      font-size: 24px;
+      font-weight: 700;
+      color: #13131B;
+      margin-bottom: 12px;
+    }
+
+    .rc .rt {
+      font-size: 14px;
+      color: var(--tm);
+      margin-bottom: 20px;
+    }
+
+    .rc .rd {
+      font-size: 15px;
+      color: var(--tm);
+      line-height: 1.65;
+      margin-bottom: 24px;
+    }
+
+    .kf {
+      list-style: none;
+      padding: 0;
+    }
+
+    .kf li {
+      padding: 8px 0;
+      padding-left: 24px;
+      position: relative;
+      font-size: 14px;
+      color: #0C0C0C;
+      border-bottom: 1px solid #F0F0F0;
+    }
+
+    .kf li:last-child {
+      border-bottom: none;
+    }
+
+    .kf li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      font-weight: 700;
+    }
+
+    .c1 .kf li::before {
+      color: var(--p);
+    }
+
+    .c2 .kf li::before {
+      color: var(--pk);
+    }
+
+    .c3 .kf li::before {
+      color: var(--g);
+    }
+
+    /* Process */
+    .proc {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      margin-top: 50px;
+    }
+
+    .box {
+      padding: 36px;
+      background: rgba(255, 255, 255, .03);
+      border: 1px solid rgba(255, 255, 255, .08);
+      border-radius: 20px;
+    }
+
+    .box h3 {
+      font-family: Sora;
+      font-size: 20px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 16px;
+    }
+
+    .box p,
+    .box li {
+      font-size: 15px;
+      color: var(--tl);
+      line-height: 1.7;
+    }
+
+    .box ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 12px;
+    }
+
+    .box ul li {
+      padding: 6px 0;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .box ul li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--p2);
+      font-weight: 700;
+    }
+
+    /* Org chart */
+    .org {
+      margin-top: 24px;
+    }
+
+    .orow {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 6px;
+    }
+
+    .ob {
+      padding: 14px 20px;
+      border-radius: 12px;
+      text-align: center;
+      min-width: 110px;
+    }
+
+    .ob.hi {
+      background: linear-gradient(135deg, var(--p), var(--p2));
+      color: white;
+    }
+
+    .ob.you {
+      background: var(--pl);
+      border: 1px solid rgba(119, 32, 184, .4);
+      color: #fff;
+    }
+
+    .ob.reg {
+      background: rgba(255, 255, 255, .04);
+      border: 1px solid rgba(255, 255, 255, .1);
+      color: #fff;
+    }
+
+    .ob b {
+      font-family: Sora;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      display: block;
+    }
+
+    .ob i {
+      font-size: 13px;
+      opacity: .8;
+      font-style: italic;
+    }
+
+    .ocon {
+      text-align: center;
+      color: rgba(255, 255, 255, .15);
+      font-size: 16px;
+      margin-bottom: 6px;
+      letter-spacing: 40px;
+    }
+
+    /* Regions */
+    .regs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 16px;
+      max-width: 400px;
+    }
+
+    .reg {
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, .08);
+      background: rgba(255, 255, 255, .02);
+      text-align: center;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--tl);
+    }
+
+    .reg.on {
+      border-color: var(--p);
+      background: var(--pl);
+      color: var(--p2);
+      font-weight: 700;
+    }
+
+    /* CTA */
+    .cta-title {
+      font-family: Sora;
+      font-size: 56px;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.15;
+      margin-bottom: 24px;
+    }
+
+    .cta-sub {
+      font-size: 20px;
+      color: var(--tl);
+      max-width: 600px;
+      margin: 0 auto 40px;
+      line-height: 1.7;
+    }
+
+    .details {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 50px;
+    }
+
+    .details div b {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--p2);
+      font-family: Sora;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .details div span {
+      font-size: 18px;
+      color: #fff;
+    }
+
+    .sep {
+      width: 4px;
+      height: 4px;
+      background: rgba(255, 255, 255, .15);
+      border-radius: 50%;
+      align-self: center;
+    }
+
+    /* Nav dots */
+    .nav {
+      position: fixed;
+      right: 30px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 100;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .nav button {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, .15);
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      transition: all .3s;
+    }
+
+    .nav button.a {
+      background: var(--p);
+      box-shadow: 0 0 12px var(--pg);
+      transform: scale(1.3);
+    }
+
+    .conf {
+      position: fixed;
+      top: 24px;
+      right: 30px;
+      z-index: 100;
+      padding: 6px 16px;
+      background: var(--pl);
+      border: 1px solid var(--pg);
+      border-radius: 6px;
+      font-family: Sora;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--p2);
+    }
+
+    /* ==================== RESPONSIVE: TABLET (max 1024px) ==================== */
+    @media (max-width: 1024px) {
+      .s {
+        padding: 50px 40px;
+      }
+
+      .s.auto {
+        padding: 60px 40px;
+      }
+
+      .h1 {
+        font-size: 52px;
+      }
+
+      .h2 {
+        font-size: 36px;
+      }
+
+      .cta-title {
+        font-size: 40px;
+      }
+
+      .pgrid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hero-pair {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .grid4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .grid3 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .features {
+        grid-template-columns: 1fr;
+      }
+
+      .feat img {
+        width: 180px;
+        min-width: 180px;
+      }
+
+      .nums {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .phases {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+      }
+
+      .tl::before {
+        display: none;
+      }
+
+      .dot {
+        display: none;
+      }
+
+      .phase {
+        padding-top: 0;
+        text-align: left;
+        padding: 20px;
+        background: rgba(119, 32, 184, .12);
+        border-radius: 16px;
+      }
+
+      .rcards {
+        grid-template-columns: 1fr;
+      }
+
+      .proc {
+        grid-template-columns: 1fr;
+      }
+
+      .details {
+        flex-wrap: wrap;
+        gap: 24px;
+      }
+
+      .sep {
+        display: none;
+      }
+
+      .nav {
+        display: none;
+      }
+
+      .conf {
+        font-size: 9px;
+        padding: 4px 12px;
+      }
+    }
+
+    /* ==================== RESPONSIVE: MOBILE (max 640px) ==================== */
+    @media (max-width: 640px) {
+      .s {
+        padding: 40px 20px;
+        min-height: auto;
+      }
+
+      .s.auto {
+        padding: 40px 20px;
+      }
+
+      .h1 {
+        font-size: 36px;
+      }
+
+      .h2 {
+        font-size: 28px;
+      }
+
+      .sub {
+        font-size: 16px;
+      }
+
+      .cta-title {
+        font-size: 32px;
+      }
+
+      .cta-sub {
+        font-size: 16px;
+      }
+
+      .badge {
+        font-size: 11px;
+        padding: 6px 14px;
+        letter-spacing: 1.5px;
+      }
+
+      .roles {
+        flex-direction: column;
+      }
+
+      .role {
+        text-align: center;
+        padding: 12px 20px;
+        font-size: 14px;
+      }
+
+      .pgrid {
+        grid-template-columns: 1fr;
+      }
+
+      .logos {
+        gap: 12px;
+      }
+
+      .cl {
+        width: 90px;
+        height: 60px;
+        padding: 8px;
+      }
+
+      .grid4,
+      .grid3 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+      }
+
+      .feat {
+        flex-direction: column;
+      }
+
+      .feat img {
+        width: 100%;
+        min-width: unset;
+      }
+
+      .nums {
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+
+      .num b {
+        font-size: 36px;
+      }
+
+      .num {
+        padding: 24px 16px;
+      }
+
+      .phases {
+        grid-template-columns: 1fr;
+      }
+
+      .rc {
+        padding: 28px 20px;
+      }
+
+      .rc h3 {
+        font-size: 20px;
+      }
+
+      .box {
+        padding: 24px;
+      }
+
+      .box h3 {
+        font-size: 18px;
+      }
+
+      .orow {
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .ob {
+        min-width: 70px !important;
+        padding: 8px 10px !important;
+      }
+
+      .ob b {
+        font-size: 9px !important;
+      }
+
+      .ocon {
+        letter-spacing: 20px !important;
+      }
+
+      .regs {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .details {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+      }
+
+      .conf {
+        top: 12px;
+        right: 12px;
+        font-size: 8px;
+        padding: 3px 10px;
+      }
+
+      .lab {
+        font-size: 11px;
+        letter-spacing: 2px;
+      }
+
+      .hero-pair {
+        gap: 24px;
+      }
+
+      .bigimg {
+        border-radius: 14px;
+      }
+
+      .thumb span {
+        font-size: 9px;
+        padding: 3px 8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="conf">Confidential</div>
+  <!-- <nav class="nav"><button class="pd a" data-slide="0"></button><button class="pd" data-slide="1"></button><button
+      class="pd" data-slide="2"></button><button class="pd" data-slide="3"></button><button class="pd"
+      data-slide="4"></button><button class="pd" data-slide="5"></button><button class="pd"
+      data-slide="6"></button><button class="pd" data-slide="7"></button><button class="pd"
+      data-slide="8"></button><button class="pd" data-slide="9"></button></nav> -->
+
+  <!-- 1 HERO -->
+  <section class="s bg-dark" id="slide-0">
+    <div class="si">
+      <div class="badge">Now Hiring — Senior Leadership</div>
+      <h1 class="h1">Build the future<br>of <span class="grad">merchant<br>services.</span></h1>
+      <p style="font-size:22px;color:var(--tl);line-height:1.6;max-width:600px;margin-bottom:50px">FlowPOS is scaling
+        from 200 merchants to 15,000. We're looking for the leaders who'll make it happen.</p>
+      <div class="roles">
+        <div class="role">Chief Operating Officer</div>
+        <div class="role">Sales Director</div>
+        <div class="role">Regional Sales Manager</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 PRODUCTS -->
+  <section class="s bg-white" id="slide-1">
+    <div class="si">
+      <div class="lab" style="color:var(--p)">What We Do</div>
+      <h2 class="h2" style="color:#13131B">One platform.<br>Everything a merchant needs.</h2>
+      <p class="sub" style="color:var(--tm)">FlowPOS is a UK-based fintech providing integrated business solutions to
+        SME merchants. Card processing, EPOS, terminals, telecoms, broadband, online ordering, and embedded banking —
+        one relationship, one bill, one support contact.</p>
+      <div class="pgrid">
+        <div class="pcard">
+          <div class="icon" style="background:var(--pl)">💳</div>
+          <h3>Card Processing</h3>
+          <p>Competitive rates, fast settlement, integrated reporting</p>
+        </div>
+        <div class="pcard">
+          <div class="icon" style="background:var(--pl)">🖥️</div>
+          <h3>Cloud EPOS</h3>
+          <p>Full POS with inventory, orders, and analytics</p>
+        </div>
+        <div class="pcard">
+          <div class="icon" style="background:rgba(229,123,97,.12)">📱</div>
+          <h3>Payment Terminals</h3>
+          <p>Countertop, portable, and mobile options</p>
+        </div>
+        <div class="pcard">
+          <div class="icon" style="background:var(--pl)">📞</div>
+          <h3>Telecoms & Broadband</h3>
+          <p>Business phone lines and connectivity</p>
+        </div>
+        <div class="pcard">
+          <div class="icon" style="background:rgba(52,193,128,.12)">🛒</div>
+          <h3>Online Ordering</h3>
+          <p>Branded ordering for hospitality and retail</p>
+        </div>
+        <div class="pcard">
+          <div class="icon" style="background:rgba(229,123,97,.12)">🏦</div>
+          <h3>Embedded Banking</h3>
+          <p>Business accounts and financial tools</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 TRUSTED BY -->
+  <section class="s auto bg-dark" id="slide-2">
+    <div class="si" style="text-align:center">
+      <div class="lab" style="color:var(--p2)">Trusted By</div>
+      <h2 class="h2" style="color:#fff;font-size:40px">Trusted by 100+ merchants across the UK</h2>
+      <p class="sub" style="color:var(--tl);margin:0 auto 20px;text-align:center">From bakeries to burger bars, estate
+        agents to rodizio grills — here are just a few of the businesses powered by FlowPOS.</p>
+      <div class="logos">
+        <div class="cl"><img src="images/logo_skinspace.jpg" alt="Client"></div>
+        <div class="cl"><img src="images/logo_nafees.jpg" alt="Client"></div>
+        <div class="cl"><img src="images/logo_legends.jpg" alt="Client"></div>
+        <div class="cl"><img src="images/logo_estabulo_b.jpg" alt="Client"></div>
+        <div class="cl"><img src="images/logo_martinco.jpg" alt="Client"></div>
+        <div class="cl"><img src="images/logo_hpr.jpg" alt="Client"></div>
+        <div class="cl"><img src="images/logo_abubakr_g.jpg" alt="Client"></div>
+        <div class="cl"><img src="images/logo_sirm.jpg" alt="Client"></div>
+        <div class="cl"><img src="images/logo_rk.jpg" alt="Client"></div>
+        <div class="cl"><img src="images/logo_frame2.jpg" alt="Client"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 EPOS -->
+  <section class="s auto bg-dark" id="slide-3" style="background:linear-gradient(135deg,#0A0A12,#13131B 50%,#1A1028)">
+    <div class="si">
+      <div class="lab" style="color:var(--p2)">Cloud EPOS — Live Product</div>
+      <div class="hero-pair">
+        <div>
+          <h2 class="h2" style="color:#fff">See what 200 merchants<br>use every day.</h2>
+          <p class="sub" style="color:var(--tl)">FlowPOS EPOS is live, processing real transactions across restaurants,
+            takeaways, and retail right now.</p>
+        </div>
+        <div class="bigimg"><img src="images/login.jpg" alt="FlowPOS"></div>
+      </div>
+      <div class="grid4">
+        <div class="thumb"><img src="images/dashboard.jpg" alt="Dashboard"><span>Dashboard</span></div>
+        <div class="thumb"><img src="images/menu.jpg" alt="Menu"><span>Menu & Categories</span></div>
+        <div class="thumb"><img src="images/customise.jpg" alt="Customise"><span>Customisation</span></div>
+        <div class="thumb"><img src="images/tables.jpg" alt="Tables"><span>Table Management</span></div>
+      </div>
+      <div class="features">
+        <div class="feat"><img src="images/pay_methods.jpg" alt="">
+          <div>
+            <h3>Multiple Payment Methods</h3>
+            <p>Cash, card, pay later, or split — all from one screen.</p>
+          </div>
+        </div>
+        <div class="feat"><img src="images/split_pay.jpg" alt="">
+          <div>
+            <h3>BlueTooth Card Readers</h3>
+            <p>Pair with Bluetooth WisePad for fast payments.</p>
+          </div>
+        </div>
+        <div class="feat"><img src="images/orders.jpg" alt="">
+          <div>
+            <h3>Live Orders</h3>
+            <p>Real-time tracking with complete, cancel, print.</p>
+          </div>
+        </div>
+        <div class="feat"><img src="images/sales.jpg" alt="">
+          <div>
+            <h3>Sales Analytics</h3>
+            <p>Daily overview by payment type and items.</p>
+          </div>
+        </div>
+        <div class="feat"><img src="images/card_reader.jpg" alt="">
+          <div>
+            <h3>Easy Order Creation</h3>
+            <p>Quickly create orders with products, quantities, and modifiers.</p>
+          </div>
+        </div>
+        <div class="feat"><img src="images/sync.jpg" alt="">
+          <div>
+            <h3>Cloud Sync</h3>
+            <p>Products, categories, tables — always current.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 DASHBOARD -->
+  <section class="s auto bg-dark" id="slide-4" style="background:linear-gradient(135deg,#0E0E16,#13131B 50%,#1A1028)">
+    <div class="si">
+      <div class="lab" style="color:var(--p2)">Online Merchant Dashboard</div>
+      <div class="hero-pair">
+        <div>
+          <h2 class="h2" style="color:#fff">Powerful back-office.<br>Dark & light mode.</h2>
+          <p class="sub" style="color:var(--tl)">Every merchant gets a full web dashboard — products, orders, analytics,
+            and business control from any browser.</p>
+        </div>
+        <div class="bigimg"><img src="images/dash_dark.jpg" alt="Dashboard"></div>
+      </div>
+      <div class="grid4">
+        <div class="thumb"><img src="images/dash_light.jpg" alt=""><span>Light Mode</span></div>
+        <div class="thumb"><img src="images/web_login.jpg" alt=""><span>Merchant Login</span></div>
+        <div class="thumb"><img src="images/signup.jpg" alt=""><span>Quick Sign Up</span></div>
+        <div class="thumb"><img src="images/branding_setup.jpg" alt=""><span>Brand Setup</span></div>
+      </div>
+      <div class="features">
+        <div class="feat"><img src="images/prod_list.jpg" alt="">
+          <div>
+            <h3>Product Catalogue</h3>
+            <p>List and grid views with filters, stock tracking, and import/export.</p>
+          </div>
+        </div>
+        <div class="feat"><img src="images/prod_grid2.jpg" alt="">
+          <div>
+            <h3>Grid View</h3>
+            <p>Visual product management with variant badges and revenue data.</p>
+          </div>
+        </div>
+        <div class="feat"><img src="images/product_stats.jpg" alt="">
+          <div>
+            <h3>Product Analytics</h3>
+            <p>Per-product revenue, sales, and order tracking.</p>
+          </div>
+        </div>
+        <div class="feat"><img src="images/add_product.jpg" alt="">
+          <div>
+            <h3>Product Editor</h3>
+            <p>Rich editor with images, categories, variants, SKUs.</p>
+          </div>
+        </div>
+        <div class="feat"><img src="images/order_detail.jpg" alt="">
+          <div>
+            <h3>Order Management</h3>
+            <p>Full order details with payment info, tracking timeline and refunds.</p>
+          </div>
+        </div>
+        <div class="feat"><img src="images/permissions.jpg" alt="">
+          <div>
+            <h3>User Permissions</h3>
+            <p>Granular access control per widget — assign revenue, products, and more to specific users.</p>
+          </div>
+        </div>
+        <div class="feat"><img src="images/branding_setup.jpg" alt="">
+          <div>
+            <h3>Brand Customisation</h3>
+            <p>Each merchant uploads their logo and sets primary and accent colours.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 NUMBERS -->
+  <section class="s bg-dark" id="slide-5">
+    <div class="si">
+      <div class="lab" style="color:var(--p2)">The Opportunity</div>
+      <h2 class="h2" style="color:#fff">Where we are today.</h2>
+      <p class="sub" style="color:var(--tl)">Bootstrapped to 200 merchants with zero sales team. Product-market fit
+        proven. Time to build the engine.</p>
+      <div class="nums">
+        <div class="num"><b class="grad">200</b><span>Live Merchants</span></div>
+        <div class="num"><b class="grad">£5M</b><span>Monthly Card Volume</span></div>
+        <div class="num"><b class="grad">15K</b><span>Merchant Target (24months)</span></div>
+        <div class="num"><b class="grad">£3–5M</b><span>Funding Round</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 GROWTH -->
+  <section class="s bg-white" id="slide-6">
+    <div class="si">
+      <div class="lab" style="color:var(--p)">Growth Strategy</div>
+      <h2 class="h2" style="color:#13131B">Phased regional rollout. Prove it, then scale it.</h2>
+      <p class="sub" style="color:var(--tm)">Start with 2 of 6 UK regions, prove the model, expand nationally over 24
+        months.</p>
+      <div class="tl">
+        <div class="phases">
+          <div class="phase">
+            <div class="dot" style="left:calc(12.5% - 10px)"></div><small>Phase 1</small><b>Months 1–6</b>
+            <p>Launch 2 regions<br>Build first teams</p>
+            <div class="target">1,500–2,500</div>
+          </div>
+          <div class="phase">
+            <div class="dot" style="left:calc(37.5% - 10px)"></div><small>Phase 2</small><b>Months 7–12</b>
+            <p>Expand to 4 regions<br>Refine playbook</p>
+            <div class="target">5,000–7,000</div>
+          </div>
+          <div class="phase">
+            <div class="dot" style="left:calc(62.5% - 10px)"></div><small>Phase 3</small><b>Months 13–18</b>
+            <p>6 regions live</p>
+            <div class="target">9,000–12,000</div>
+          </div>
+          <div class="phase">
+            <div class="dot" style="left:calc(87.5% - 10px)"></div><small>Phase 4</small><b>Months 19–24</b>
+            <p>Hit the target</p>
+            <div class="target">15,000+</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 ROLES -->
+  <section class="s auto bg-gray" id="slide-7">
+    <div class="si">
+      <div class="lab" style="color:var(--p)">The Roles</div>
+      <h2 class="h2" style="color:#13131B">Three roles. One mission.</h2>
+      <div class="rcards">
+        <div class="rc c1"><span class="rb">Operations</span>
+          <h3>Chief Operating Officer</h3>
+          <p class="rt">Reports to: CEO</p>
+          <p class="rd">Own everything operational. Free the founder. Build infrastructure for 15,000 merchants.</p>
+          <ul class="kf">
+            <li>Take over day-to-day operations</li>
+            <li>Manage 14 engineers via two CTOs</li>
+            <li>Build merchant support from scratch</li>
+            <li>Scale onboarding & compliance</li>
+            <li>Establish KPIs and reporting</li>
+          </ul>
+        </div>
+        <div class="rc c2"><span class="rb">Commercial</span>
+          <h3>Sales Director</h3>
+          <p class="rt">Reports to: CEO</p>
+          <p class="rd">Build the sales engine from zero. Choose the first 2 regions. Lead the team to 15,000.</p>
+          <ul class="kf">
+            <li>Select and launch 2 UK regions</li>
+            <li>Recruit RSMs and field reps</li>
+            <li>Design compensation & incentives</li>
+            <li>Build CRM, pipeline & playbooks</li>
+            <li>Scale to 6 regions over 24 months</li>
+          </ul>
+        </div>
+        <div class="rc c3"><span class="rb">Regional</span>
+          <h3>Regional Sales Manager</h3>
+          <p class="rt">Reports to: Sales Director</p>
+          <p class="rd">One of the first two. Prove the model. What works here gets rolled out nationally.</p>
+          <ul class="kf">
+            <li>Own your regional revenue target</li>
+            <li>Recruit & manage 8–10 field reps</li>
+            <li>Close 10–15 merchants/mo personally</li>
+            <li>Build local networks & partnerships</li>
+            <li>Shape the playbook for future regions</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 PROCESS -->
+  <section class="s bg-dark" id="slide-8">
+    <div class="si">
+      <div class="lab" style="color:var(--p2)">The Process</div>
+      <h2 class="h2" style="color:#fff">Show us how you think.</h2>
+      <p class="sub" style="color:var(--tl)">Prepare a plan and present it. No trick questions — just your vision for
+        FlowPOS.</p>
+      <div class="proc">
+        <div class="box">
+          <h3>Your Presentation</h3>
+          <p>Prepare a 100-Day Plan (or Territory Plan for RSMs).</p>
+          <ul>
+            <li>COO & Sales Director: 30 min + 30 min Q&A</li>
+            <li>Regional Sales Manager: 20 min + 20 min Q&A</li>
+            <li>Format: slides (PowerPoint or PDF)</li>
+            <li>10 working days to prepare</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>What We're Evaluating</h3>
+          <ul>
+            <li>Strategic thinking — big picture vision</li>
+            <li>Operational realism — grounded plans</li>
+            <li>Relevant experience — proven track record</li>
+            <li>Self-awareness — honesty about gaps</li>
+            <li>Cultural fit — thrive in a scale-up</li>
+            <li>Candour — challenge us where needed</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Org Structure</h3>
+          <div class="org">
+            <div class="orow">
+              <div class="ob hi"><b>CEO</b><i>Zayn</i></div>
+            </div>
+            <div class="ocon">│</div>
+            <div class="orow">
+              <div class="ob you"><b>COO</b><i>You?</i></div>
+              <div class="ob you"><b>Sales Dir</b><i>You?</i></div>
+              <div class="ob reg"><b>EA</b><i>Beth</i></div>
+            </div>
+            <div class="ocon">│ │</div>
+            <div class="orow">
+              <div class="ob reg" style="min-width:80px;padding:10px"><b style="font-size:10px">CTOs</b></div>
+              <div class="ob reg" style="min-width:80px;padding:10px"><b style="font-size:10px">Support</b></div>
+              <div class="ob you" style="min-width:80px;padding:10px"><b style="font-size:10px">RSMs</b><i
+                  style="font-size:11px">You?</i></div>
+              <div class="ob reg" style="min-width:80px;padding:10px"><b style="font-size:10px">Reps</b></div>
+            </div>
+          </div>
+        </div>
+        <div class="box">
+          <h3>6 UK Regions</h3>
+          <p style="margin-bottom:16px">We launch in 2 first. You tell us which.</p>
+          <div class="regs">
+            <div class="reg on">Scotland & NI</div>
+            <div class="reg on">North England</div>
+            <div class="reg">Midlands</div>
+            <div class="reg">Wales & SW</div>
+            <div class="reg">South East</div>
+            <div class="reg">London</div>
+          </div>
+          <p style="margin-top:14px;font-size:12px;opacity:.5">* Highlighted are illustrative — you choose</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 CTA -->
+  <section class="s bg-dark" id="slide-9" style="background:linear-gradient(135deg,#08080E,#13131B 50%,#1A1028)">
+    <div class="si" style="text-align:center">
+      <h2 class="cta-title">Ready to build<br>something <span class="grad">extraordinary?</span></h2>
+      <p class="cta-sub">This is a ground-floor opportunity to shape the leadership of a fast-growing fintech. The first
+        team we hire will define how FlowPOS operates for years to come.</p>
+      <div class="details">
+        <div><b>Email</b><span><button class="email-button"
+              style="background:none;border:none;cursor:pointer;color:#fff;font-size:16px;font-weight:500;"
+              onclick="window.location.href='mailto:zayn@flowpos.co.uk'">zayn@flowpos.co.uk</button></span></div>
+        <div class="sep"></div>
+        <div><b>Phone</b><span>+44 7981 904 656</span></div>
+        <div class="sep"></div>
+        <div><b>Deadline</b><span>1st March, 2026</span></div>
+        <div class="sep"></div>
+        <div><b>Location</b><span>London, UK</span></div>
+      </div>
+    </div>
+  </section>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+  <script>
+    const slides = document.querySelectorAll('.s'), dots = document.querySelectorAll('.nav button');
+    const io = new IntersectionObserver(e => { e.forEach(x => { if (x.isIntersecting) { const i = [...slides].indexOf(x.target); dots.forEach((d, j) => d.classList.toggle(
